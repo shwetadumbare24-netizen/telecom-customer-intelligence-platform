@@ -1,0 +1,38 @@
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+.venv/
+venv/
+.pytest_cache/
+
+# Node / Frontend
+frontend/node_modules/
+frontend/dist/
+
+# Runtime Data, Models & Generated Artifacts
+backend/data/app.db
+backend/data/app.db-*
+backend/data/raw/*.csv
+backend/data/raw/*.xlsx
+backend/data/raw/*.xls
+backend/data/uploads/*
+!backend/data/uploads/.gitkeep
+backend/data/cleaned/*
+!backend/data/cleaned/.gitkeep
+backend/models/*
+!backend/models/.gitkeep
+backend/reports/*
+!backend/reports/.gitkeep
+
+# Environment & IDE
+.env*
+!.env.example
+.vscode/
+.idea/
+*.log
+
+# Database files
+*.db
+*.sqlite
+*.sqlite3

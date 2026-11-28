@@ -5,6 +5,11 @@ An end-to-end enterprise Data Science & Customer Churn Analytics platform built 
 > **Status:** Complete (Phases 1–6: Full-Stack Enterprise Analytics Platform with PDF & Excel Executive Reporting)
 
 ---
+## Live Demo
+
+- **Frontend:** https://telecom-customer-intelligence-platf.vercel.app
+- **Backend API:** https://telecom-customer-intelligence-platform-1.onrender.com
+- **API Documentation (Swagger):** https://telecom-customer-intelligence-platform-1.onrender.com/docs
 
 ## Project Structure
 

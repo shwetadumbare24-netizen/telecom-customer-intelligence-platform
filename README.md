@@ -11,6 +11,11 @@ An end-to-end enterprise Data Science & Customer Churn Analytics platform built 
 - **Backend API:** https://telecom-customer-intelligence-platform-1.onrender.com
 - **API Documentation (Swagger):** https://telecom-customer-intelligence-platform-1.onrender.com/docs
 
+## Project Screenshots
+
+### Executive Dashboard
+
+![Executive Dashboard](screenshots/dashboard.png)
 ## Project Structure
 
 ```text

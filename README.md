@@ -14,7 +14,7 @@ An end-to-end enterprise Data Science & Customer Churn Analytics platform built 
 
 ## Project Screenshots
 
-### Executive Dashboard
+## Executive Dashboard
 
 <p align="center">
   <img src="https://github.com/shwetadumbare24-netizen/telecom-customer-intelligence-platform/blob/main/screenshots/dashboard.PNG?raw=true" alt="Executive Dashboard" width="100%">

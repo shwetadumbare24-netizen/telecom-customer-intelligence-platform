@@ -15,7 +15,6 @@ An end-to-end enterprise Data Science & Customer Churn Analytics platform built 
 
 ### Executive Dashboard
 
-![Executive Dashboard](screenshots/dashboard.PNG)
 ## Project Structure
 
 ```text

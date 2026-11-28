@@ -51,13 +51,14 @@ class Settings:
     max_upload_size_mb: int = 50
     allowed_extensions: tuple[str, ...] = (".csv", ".xlsx", ".xls")
     cors_origins: list[str] = field(
-        default_factory=lambda: [
-            "http://localhost:5173",
-            "http://127.0.0.1:5173",
-            "http://localhost:3000",
-            "http://127.0.0.1:3000",
-        ]
-    )
+    default_factory=lambda: [
+        "http://localhost:5173",
+        "http://127.0.0.1:5173",
+        "http://localhost:3000",
+        "http://127.0.0.1:3000",
+        "https://telecom-customer-intelligence-platf.vercel.app",
+    ]
+)
 
     def __post_init__(self) -> None:
         if self.data_dir is None:
